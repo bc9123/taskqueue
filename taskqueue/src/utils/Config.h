@@ -20,7 +20,8 @@ public:
   int get_port() const;
   int get_thread_count() const;
   int get_job_timeout_milliseconds() const;
-  std::string get_db_path() const;
+  std::string get_data_dir() const;
+  int get_wal_batch_size() const;
   std::string get_log_file() const;
   std::string get_log_level() const;
 

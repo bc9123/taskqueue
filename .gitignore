@@ -31,3 +31,15 @@ taskqueue-api/dist/
 *.ilk
 *.exp
 *.lib
+*.sst
+
+# LSM data directories
+jobs-data/
+test_store*/
+test_lsm_store/
+
+# WAL files
+wal.log
+
+# Config files
+config.json

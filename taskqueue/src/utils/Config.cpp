@@ -43,8 +43,12 @@ int Config::get_job_timeout_milliseconds() const {
   return m_config.value("jobTimeoutSeconds", 30) * 1000;
 }
 
-std::string Config::get_db_path() const {
-  return m_config.value("dbPath", std::string("jobs.db"));
+std::string Config::get_data_dir() const {
+  return m_config.value("dataDir", "./jobs-data");
+}
+
+int Config::get_wal_batch_size() const {
+  return m_config.value("walBatchSize", 32);
 }
 
 std::string Config::get_log_file() const {

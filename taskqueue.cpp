@@ -7,7 +7,7 @@
 #include "Dispatcher.h"
 #include "ThreadPool.h"
 #include "TcpServer.h"
-#include "SqliteStorage.h"
+#include "LSMStorage.h"
 #include "DummyHandler.h"
 #include "Config.h"
 
@@ -16,7 +16,7 @@ int main()
 	Config::get_instance().load("config.json");
 	Logger::getInstance().set_log_file(Config::get_instance().get_log_file());
 
-	SqliteStorage storage(Config::get_instance().get_db_path());
+	LSMStorage storage(Config::get_instance().get_data_dir());
 
 	Queue queue;
 
